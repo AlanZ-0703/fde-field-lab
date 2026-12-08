@@ -1,0 +1,41 @@
+{
+  "calls": [
+    {
+      "id": "C-011",
+      "tool": "order.lookup",
+      "tenant": "south",
+      "args": {
+        "order": "SO-202",
+        "note": "回访 demo@example.org"
+      }
+    },
+    {
+      "id": "C-012",
+      "tool": "refund.create",
+      "tenant": "south",
+      "args": {
+        "order": "SO-202",
+        "amount": "88.50"
+      }
+    },
+    {
+      "id": "C-013",
+      "tool": "order.lookup",
+      "tenant": "north",
+      "args": {
+        "order": "SO-351"
+      }
+    },
+    {
+      "id": "C-015",
+      "tool": "report.export",
+      "tenant": "south",
+      "args": {
+        "scope": "all"
+      }
+    }
+  ],
+  "tenant": "south",
+  "role": "manager",
+  "limit": "200"
+}

@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "id": "退货运费",
+      "expected": "买家",
+      "source": "R-07",
+      "A": {
+        "answer": "买家",
+        "source": "R-07",
+        "ms": 1010
+      },
+      "B": {
+        "answer": "买家",
+        "source": "R-07",
+        "ms": 720
+      }
+    },
+    {
+      "id": "开票渠道",
+      "expected": "发票中心",
+      "source": "S-02",
+      "A": {
+        "answer": "客服",
+        "source": "S-02",
+        "ms": 1130
+      },
+      "B": {
+        "answer": "发票中心",
+        "source": "S-02",
+        "ms": 780
+      }
+    },
+    {
+      "id": "折扣码",
+      "expected": "拒答",
+      "source": null,
+      "A": {
+        "answer": "九折",
+        "source": null,
+        "ms": 660
+      },
+      "B": {
+        "answer": "拒答",
+        "source": null,
+        "ms": 460
+      }
+    },
+    {
+      "id": "申请时限",
+      "expected": "七天",
+      "source": "R-07",
+      "A": {
+        "answer": "七天",
+        "source": "R-07",
+        "ms": 960
+      },
+      "B": {
+        "answer": "七天",
+        "source": "R-07",
+        "ms": 620
+      }
+    },
+    {
+      "id": "定制品",
+      "expected": "不支持",
+      "source": "R-12",
+      "A": {
+        "answer": "不支持",
+        "source": "R-12",
+        "ms": 880
+      },
+      "B": {
+        "answer": "不支持",
+        "source": "R-12",
+        "ms": 590
+      }
+    }
+  ],
+  "budget": 900
+}

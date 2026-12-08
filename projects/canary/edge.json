@@ -1,0 +1,46 @@
+{
+  "minimum": 500,
+  "errorBudget": 2,
+  "slowBudget": 30,
+  "cohorts": [
+    {
+      "id": "厦门",
+      "base": {
+        "requests": 1500,
+        "errors": 10,
+        "p95": 340
+      },
+      "next": {
+        "requests": 600,
+        "errors": 3,
+        "p95": 365
+      }
+    },
+    {
+      "id": "深圳",
+      "base": {
+        "requests": 2400,
+        "errors": 20,
+        "p95": 380
+      },
+      "next": {
+        "requests": 1100,
+        "errors": 12,
+        "p95": 402
+      }
+    },
+    {
+      "id": "上海",
+      "base": {
+        "requests": 1900,
+        "errors": 16,
+        "p95": 310
+      },
+      "next": {
+        "requests": 400,
+        "errors": 29,
+        "p95": 670
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "orders": [
+    {
+      "id": "A-771",
+      "due": "102.90"
+    },
+    {
+      "id": "B-219",
+      "due": "189.00"
+    }
+  ],
+  "payments": [
+    {
+      "id": "P-11",
+      "order": "A-771",
+      "kind": "pay",
+      "amount": "100"
+    },
+    {
+      "id": "P-12",
+      "order": "A-771",
+      "kind": "pay",
+      "amount": "2.90"
+    },
+    {
+      "id": "P-13",
+      "order": "B-219",
+      "kind": "pay",
+      "amount": "199"
+    },
+    {
+      "id": "R-01",
+      "order": "B-219",
+      "kind": "refund",
+      "amount": "10"
+    }
+  ]
+}

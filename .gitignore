@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.sqlite*
+*.db
+__pycache__/
+*.pyc
+.env*
+.venv/
+instance/
+playwright-report/
+test-results/
+*.log
+.DS_Store
+*.tsbuildinfo
+.runtime/
+.ruff_cache/

@@ -1,0 +1,27 @@
+{
+  "name": "fde-field-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite --host 127.0.0.1",
+    "start": "python server.py",
+    "test": "python -m unittest discover -s tests -v",
+    "test:ui": "python -m tests.browser"
+  },
+  "dependencies": {
+    "lucide-react": "^0.525.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "prettier": "^3.6.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.1.5"
+  }
+}
